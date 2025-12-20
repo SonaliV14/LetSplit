@@ -1,0 +1,14 @@
+REQUIREMENTS
+
+1. User can join a group.
+2. User can leave a group.
+3. User can add an expense in a group.
+4. User can settle an expense in a group.
+5. Adding an expense should be based on multiple strategies:
+   - Equal Split
+   - Percentage Split
+   - Exact Split
+6. A user cannot leave a group without settling all pending expenses.
+7. A notification should be sent when:
+   - An expense is added
+   - An expense is settled
