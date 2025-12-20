@@ -2,6 +2,7 @@
 
 LetSplit is a backend-focused expense sharing application, inspired by Splitwise. It is designed to demonstrate object-oriented design, clean architecture, and balanced simplification logic.
 
+
 **The repository includes:**
 
 Functional requirements
@@ -30,6 +31,7 @@ UML class diagram (JPEG Image)
 
 The application follows object-oriented principles and uses design patterns to ensure extensibility and maintainability.
 
+
 **Key Design Patterns Used**
 
 Strategy Pattern – for handling different split types (Equal, Exact, Percentage)
@@ -39,6 +41,7 @@ Factory Pattern – for selecting split strategy at runtime
 Observer Pattern – to notify users when balances change
 
 Model-Driven Design – clean separation between entities and business logic
+
 
 **UML Class Diagram**
 
@@ -51,6 +54,7 @@ The UML diagram defines the core entities and relationships:
 5) DebtSimplifier – simplifies balances
 
 *Refer to the attached UML diagram in the repository for full class relationships.
+
 
 **Core Components**
 
@@ -83,6 +87,7 @@ The UML diagram defines the core entities and relationships:
 - Reduces multiple transactions
 - Computes net balances efficiently
 
+
 **Database Schema**
 
 The SQL file defines tables for:
@@ -102,6 +107,7 @@ The schema is designed to:
 
 *See the .sql file in the repository for the complete schema.
 
+
 **API Endpoints**
 
 The JavaScript file documents REST-style endpoints such as:
@@ -117,6 +123,7 @@ These endpoints serve as a contract between frontend and backend layers.
 
 **This project focuses primarily on design and backend logic, not deployment.**
 
+
 **Repository Context**
 
 This project was built as part of an Engineering Design Assignment with the goal of evaluating:
@@ -125,6 +132,7 @@ This project was built as part of an Engineering Design Assignment with the goal
 - Code structure and clarity
 - Extensibility and correctness
 - Ability to explain architectural decisions
+
 
 **Author**
 
